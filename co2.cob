@@ -1,0 +1,10 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. CO2.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 TONNES PIC 99.99.
+       PROCEDURE DIVISION.
+           COMPUTE TONNES ROUNDED =
+               1000 * 1.609344 * 3.0 * (12 * 44.01 / 170.34) / 1000.
+           DISPLAY TONNES.
+           STOP RUN.
